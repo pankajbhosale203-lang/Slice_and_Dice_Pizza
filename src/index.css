@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scrollbar-width: none;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    border: 1px solid #ccc;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+    height: 75px;
+}
+
+.brand-name {
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 22px;
+    margin: 20px;
+    color: #E63946;
+}
+
+.cart {
+    text-decoration: none;
+    margin: 20px 30px 20px 20px;
+    font-size: 20px;
+    color: #000000;
+    font-weight: 500;
+}
+
+#cart-heading {
+    font-size: 28px;
+    font-weight: 700;
+    margin-top: 30px;
+    margin-left: 200px;
+}
+
+.empty-cart {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 70px;
+}
+
+#cart-status {
+    color: #777777;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+#home-btn {
+    text-decoration: none;
+    padding: 10px 15px;
+    background-color: #D62839;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 8px;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    height: 330px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#img-section {
+    height: 50%;
+    width: 250px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#img-section img {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    object-fit: cover;
+}
+
+#pizza-info {
+    height: 50%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0px 10px;
+}
+
+#pizza-name {
+    font-size: 22px;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+#description {
+    font-size: 14px;
+    color: grey;
+}
+
+#pizza-foot {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 10px 20px;
+}
+
+#add-to-cart {
+    background-color: #D62839;
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: white;
+}
+
+#price {
+    color: #D62839;
+}
+
+#home-title {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#tagline {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+#compliment {
+    color: grey;
+}
+
+#pizza-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+#home-page {
+    width: 70%;
+    max-width: 1200px;
+    margin: 0px auto;
+}
+
+#order-confirmation {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+
+#greeting {
+    color: #777777;
+}
+
+.tick {
+    font: 72px 'Segoe UI',
+        Tahoma,
+        Geneva,
+        Verdana,
+        sans-serif;
+
+}
